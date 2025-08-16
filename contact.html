@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us</title>
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&family=Lora:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Custom Stylesheet -->
+    <style>
+        :root {
+            --bs-color-primary: #2E7D32; /* Sage Green */
+            --bs-color-primary-dark: #1B5E20; 
+            --bs-color-accent: #80CBC4; /* Muted Teal */
+            --bs-color-accent-hover: #4DB6AC;
+            --bs-color-background-light: #FAFAF9;
+            --bs-color-text-dark: #1F2937;
+            --bs-color-text-medium: #4B5563;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            color: var(--bs-color-text-medium);
+        }
+
+        h1, h2, h3, h4, h5, h6 {
+            font-family: 'Playfair Display', serif;
+            color: var(--bs-color-text-dark);
+        }
+
+        p {
+            font-family: 'Lora', serif;
+            font-size: 1rem;
+            line-height: 1.6;
+        }
+
+        .btn-primary-custom {
+            background: linear-gradient(135deg, var(--bs-color-primary), var(--bs-color-accent));
+            border: none;
+            color: white;
+            font-weight: 600;
+            padding: 0.75rem 2rem;
+            border-radius: 50px;
+            transition: all 0.3s ease-in-out;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+        }
+
+        .btn-primary-custom:hover {
+            transform: translateY(-2px) scale(1.03);
+            background: linear-gradient(135deg, var(--bs-color-primary-dark), var(--bs-color-accent-hover));
+            box-shadow: 0 8px 20px rgba(0, 150, 136, 0.3);
+            color: white;
+        }
+
+        .main-header {
+            background-color: var(--bs-color-background-light);
+            box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+
+        .navbar-brand {
+            display: flex;
+            align-items: center;
+        }
+
+        .navbar-brand img {
+            height: 5rem;
+            margin-right: 0;
+        }
+
+        .logo-text {
+            line-height: 1.2;
+        }
+
+        .logo-text .sub-text {
+            display: block;
+            font-size: 0.875rem;
+            color: #6c757d;
+            font-weight: 500;
+        }
+
+        .nav-link.active, .nav-link:hover {
+            color: var(--bs-color-accent-hover) !important;
+        }
+
+        .main-footer {
+            background-color: var(--bs-color-background-light);
+            padding: 3rem 0;
+        }
+
+        .offcanvas.show {
+            transition: transform .4s cubic-bezier(0.23, 1, 0.32, 1);
+        }
+        .offcanvas.hiding, .offcanvas.show {
+            visibility: visible;
+        }
+
+        body {
+            transition: opacity 0.3s ease-in-out;
+            opacity: 1;
+        }
+
+        body.fade-out {
+            opacity: 0;
+        }
+        
+        /* Contact Page Styles */
+        .map-placeholder {
+            height: 16rem; /* Corresponds to h-64 in Tailwind */
+        }
+    </style>
+</head>
+<body>
+    <header id="main-header"></header>
+
+    <main class="py-5 py-md-5 bg-light">
+        <div class="container-fluid container-xl px-4 px-sm-5 px-lg-8">
+            <h2 class="h2 fw-semibold text-center text-dark mb-5">Get in Touch</h2>
+            <div class="row g-5 align-items-stretch">
+                <!-- Contact Form -->
+                <div class="col-md-6 d-flex">
+                    <div class="bg-white rounded-4 shadow-lg p-5 w-100">
+                        <h3 class="h3 fw-bold text-dark mb-4">Send Us a Message</h3>
+                        <form class="needs-validation" novalidate>
+                            <div class="mb-4">
+                                <label for="contact-name" class="form-label text-muted small">Name</label>
+                                <input type="text" id="contact-name" name="name" required class="form-control">
+                            </div>
+                            <div class="mb-4">
+                                <label for="contact-email" class="form-label text-muted small">Email</label>
+                                <input type="email" id="contact-email" name="email" required class="form-control">
+                            </div>
+                            <div class="mb-4">
+                                <label for="contact-message" class="form-label text-muted small">Message</label>
+                                <textarea id="contact-message" name="message" rows="5" required class="form-control"></textarea>
+                            </div>
+                            <div>
+                                <button type="submit" class="btn btn-primary-custom w-100 py-2 fs-6 fw-semibold">
+                                    Send Message
+                                </button>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+
+                <!-- Contact Info & Map (Placeholder) -->
+                <div class="col-md-6 d-flex">
+                    <div class="bg-white rounded-4 shadow-lg p-5 w-100">
+                        <h3 class="h3 fw-bold text-dark mb-4">Our Clinic</h3>
+                        <p class="text-muted mb-3">
+                            <span class="d-block fw-semibold text-dark">Address:</span> 123 Health Ave, Wellness City, State, USA 12345
+                        </p>
+                        <p class="text-muted mb-3">
+                            <span class="d-block fw-semibold text-dark">Phone:</span> (123) 456-7890
+                        </p>
+                        <p class="text-muted mb-4">
+                            <span class="d-block fw-semibold text-dark">Email:</span> info@holistic-healing.com
+                        </p>
+                        <div class="map-placeholder w-100 bg-secondary-subtle rounded d-flex align-items-center justify-content-center text-muted">
+                            [Map Placeholder or Clinic Photo]
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer id="main-footer"></footer>
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
