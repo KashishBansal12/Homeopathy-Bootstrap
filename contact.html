@@ -112,11 +112,61 @@
         
         /* Contact Page Styles */
         .map-placeholder {
-            height: 16rem; /* Corresponds to h-64 in Tailwind */
+            height: 16rem;
         }
     </style>
 </head>
+
 <body>
+     <header class="main-header">
+        <nav class="navbar navbar-expand-md navbar-light">
+            <div class="container-fluid container-xl px-4 px-sm-5 px-lg-8">
+                <a class="navbar-brand" href="index.html">
+                    <img src="Large Logo.png" alt="Dr. [Doctor's Name] Logo">
+                    <span class="logo-text ms-2">
+                        <span class="h4 d-block fw-bold text-dark mb-0">Dr. [Doctor's Name]</span>
+                        <span class="sub-text">Holistic Healing</span>
+                    </span>
+                </a>
+                <a href="appointment.html" class="btn btn-primary-custom d-md-none me-3">Book</a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="offcanvas" data-bs-target="#offcanvasNavbar" aria-controls="offcanvasNavbar" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <div class="offcanvas offcanvas-start" tabindex="-1" id="offcanvasNavbar" aria-labelledby="offcanvasNavbarLabel">
+                    <div class="offcanvas-header">
+                        <h5 class="offcanvas-title" id="offcanvasNavbarLabel">Menu</h5>
+                        <button type="button" class="btn-close text-reset" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+                    </div>
+                    <div class="offcanvas-body">
+                        <ul class="navbar-nav ms-auto mb-2 mb-md-0 d-flex align-items-md-center">
+                            <li class="nav-item">
+                                <a class="nav-link text-muted me-md-2" href="index.html">Home</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link text-muted me-md-2" href="about.html">About Us</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link text-muted me-md-2" href="services.html">Services</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link text-muted me-md-2" href="team.html">Team</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link text-muted me-md-2" href="insights.html">Insights</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link text-muted me-md-4" href="contact.html">Contact</a>
+                            </li>
+                            <li class="nav-item d-none d-md-block">
+                                <a href="appointment.html" class="btn btn-primary-custom">Book Appointment</a>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </nav>
+    </header>
     <header id="main-header"></header>
 
     <main class="py-5 py-md-5 bg-light">
